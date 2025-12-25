@@ -1,0 +1,48 @@
+:root{
+    --green : #22C55E;
+    --green_hover : #16a34a;
+    --perpule : #d633ff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.h-font {
+    font-family: 'Merienda', cursive;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    padding-top: 100px;
+}
+
+.btn-green {
+    background-color: var(--green);
+    color: white;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-green:hover {
+    background-color: var(--green_hover);
+    color: white;
+}
+
+.h-line{
+    width: 150px;
+    margin: 0 auto;
+    height: 1.7px;
+}
+.custom-alert{
+    position: fixed;
+    top: 25px;
+    right: 25px;
+}
